@@ -23,10 +23,10 @@ const SelectedData = ({ portfoData }: detailType) => {
         <table className="border min-w-full">
           <thead className="bg-gray-300">
             <tr>
-              <th scope="col" className="px-6 py-3 border-b">
+              <th  className="px-6 py-3 border-b">
                 Name
               </th>
-              <th scope="col" className="px-6 py-3 border-b">
+              <th  className="px-6 py-3 border-b">
                 Value
               </th>
             </tr>
