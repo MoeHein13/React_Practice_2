@@ -56,7 +56,7 @@ const HomePage = () => {
       {loading && <div className="text-blue-300 text-center"> Loading....</div>}
       {error && <div className="text-red-500 text-center">{error}</div>}
       {!loading && !error && (
-        <div className="m-3">
+        <div className="m-3 ">
           <DropDown portfolios={portfolios} selectedPort={selectedPort} handleSelectPort={hanldeSelectPort} />
           {portfoData ? <SelectedData portfoData={portfoData}/> : <EmptyState/>}
         </div>
