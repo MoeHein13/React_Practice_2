@@ -1,0 +1,36 @@
+{
+  "referencePortfolio": [
+    {
+      "referencePortfolio": "Growth Model Portfolio",
+      "shortName": "BALANCED",
+      "activeStatus": false,
+      "riskLevel": 0,
+      "draftFlag": false,
+      "uniqueId": null
+    },
+    {
+      "referencePortfolio": "Income Model Portfolio",
+      "shortName": "INCOME",
+      "activeStatus": true,
+      "riskLevel": 2,
+      "draftFlag": false,
+      "uniqueId": "INC-001"
+    },
+    {
+      "referencePortfolio": "Aggressive Growth Portfolio",
+      "shortName": "AGGR",
+      "activeStatus": true,
+      "riskLevel": 4,
+      "draftFlag": true,
+      "uniqueId": "AGG-101"
+    },
+    {
+      "referencePortfolio": "Conservative Portfolio",
+      "shortName": "CONS",
+      "activeStatus": true,
+      "riskLevel": 1,
+      "draftFlag": false,
+      "uniqueId": "CONS-202"
+    }
+  ]
+}
